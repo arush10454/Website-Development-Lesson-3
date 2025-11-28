@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <title>navigation</title>
+        <style>
+            body{
+                margin: 0;
+                font-family: Arial, Helvetica, sans-serif;
+                background-color: #deb878;
+            }
+            .topnav{
+                overflow: hidden;
+                background-colour: #333;
+            }
+            .topnav a{
+                float: left;
+                color: deeppink;
+                text-align: center;
+                padding: 14px 16px;
+                text-decoration: none;
+                font-size: 17px;
+            }
+            .topnav a:hover{
+                background-color: blueviolet;
+                color: deepskyblue;
+            }
+            .topnav a.active{
+                background-color: yellowgreen;
+                color: darkcyan;
+            }
+            h1{
+                text-align: center;
+                text-decoration: underline;
+                text-transform: capitalize;
+            }
+            .carousel-container {
+                display: flex;
+                justify-content: center;
+                align-items: center;
+                height: 300px; /* Adjust based on your image height */
+            }
+            /* Hide all slides by default */
+            .myslides {
+                display: none;
+                max-height: 100%; /* Ensure images fit within container */
+                max-width: 100%;
+            }
+
+        </style>
+    </head>
+    <body>
+        <div class="topnav">
+            <a class="active" href="index.html">home</a>
+            <a href="about.html">about</a>
+            <a href="contactme.html">contact me</a>
+            <a href="gallery.html">Gallery</a>
+        </div>
+        
+        <h1>My favourite places</h1>
+        <div class="carousel-container">
+            <img class="myslides" src="nature 1.jpg" height="300" width="300" alt="Slide 1">
+            <img class="myslides" src="nature 2.jpg" height="300" width="300" alt="Slide 2">
+            <img class="myslides" src="nature 3.webp" height="300" width="300" alt="Slide 3">
+        </div>
+        <h1>Pizza</h1>
+        <p>
+            <img src="Pizza.png" style="width:350px; height:270px; float:right; margin-left:15px;">
+
+            Pizza (Italian: [ˈpittsa], Neapolitan: [ˈpittsə]) is a savory dish of Italian origin consisting of a usually round,
+            flattened base of leavened wheat-based dough topped with tomatoes, cheese, and often various other ingredients (such as
+            anchovies, mushrooms, onions, olives, pineapple, meat, etc.), which is then baked at a high temperature, traditionally
+            in a wood-fired oven.[1] A small pizza is sometimes called a pizzetta. A person who makes pizza is known as a pizzaiolo.
+        </p>
+        <br><br><br><br><br> <br><br><br><br><br>
+        <h1>Pastries</h1>
+        <p>
+            <img src="Pastries.webp" style="width:350px; height:280px; float:right; margin-left:20px;">
+
+        Pastry refers to a variety of doughs, as well as the sweet and savoury baked goods made from them. These goods are often
+        called pastries as a synecdoche, and the dough may be accordingly called pastry dough for clarity. Sweetened pastries
+        are often described as bakers' confectionery
+        </p>
+        
+        <script src="script.js">
+            
+        </script>
+    </body>
+</html>
